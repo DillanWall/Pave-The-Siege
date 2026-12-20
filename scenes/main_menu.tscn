@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ct22fekfvn40d"]
+
+[ext_resource type="Script" uid="uid://cd18howp58rh5" path="res://scripts/MainMenu.gd" id="1_l6cm7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_l6cm7"]
+font_size = 37
+font_color = Color(0.29803923, 0.1764706, 0.27058825, 1)
+
+[node name="MainMenu" type="Control" unique_id=413805408]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 549.0
+offset_bottom = 294.0
+script = ExtResource("1_l6cm7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=803103418]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.66295564, 0.34489858, 0.41497996, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1677068250]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 226.0
+offset_right = 783.0
+offset_bottom = 277.0
+text = "Click anywhere to start"
+label_settings = SubResource("LabelSettings_l6cm7")
+
+[node name="Label2" type="Label" parent="." unique_id=596345500]
+layout_mode = 0
+offset_left = 261.0
+offset_top = 437.0
+offset_right = 936.0
+offset_bottom = 488.0
+text = "Avoid the cannons and reach the end!
+      Click and drag to draw a path"
+label_settings = SubResource("LabelSettings_l6cm7")

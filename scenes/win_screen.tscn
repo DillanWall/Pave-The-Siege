@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://duni03mqnauj8"]
+
+[ext_resource type="Script" uid="uid://cd18howp58rh5" path="res://scripts/MainMenu.gd" id="1_wv5lq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_l6cm7"]
+font_size = 37
+font_color = Color(0.19950718, 0.17921263, 0.43696964, 1)
+
+[node name="MainMenu" type="Control" unique_id=413805408]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 549.0
+offset_bottom = 294.0
+script = ExtResource("1_wv5lq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=803103418]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.34613356, 0.45543188, 0.67150956, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1677068250]
+layout_mode = 0
+offset_left = 493.0
+offset_top = 72.0
+offset_right = 905.0
+offset_bottom = 123.0
+text = "You win!"
+label_settings = SubResource("LabelSettings_l6cm7")
+
+[node name="Button" type="Button" parent="." unique_id=1431651374]
+layout_mode = 0
+offset_left = 438.0
+offset_top = 449.0
+offset_right = 689.0
+offset_bottom = 525.0
+text = "Play Again"

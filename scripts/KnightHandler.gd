@@ -1,10 +1,24 @@
 extends CharacterBody2D
 
 @export var move_speed: float = 150.0
+@export var max_health: int = 100
 
+var health: int = 100
 var current_path: Array[Vector2i] = []
 var is_moving := false
 var tile_map: TileMapLayer
+
+func take_damage(amount: int):
+	health -= amount
+	print("Knight health: ", health)
+	
+	if health <= 0:
+		die()
+
+
+func die():
+	print("Knight has died!")
+	queue_free()
 
 
 func follow_path(path: Array[Vector2i]):

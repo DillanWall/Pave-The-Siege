@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dan217ija61ey"]
+
+[ext_resource type="Script" uid="uid://doielf0aca2v6" path="res://scripts/Cannon.gd" id="1_3pe62"]
+[ext_resource type="Texture2D" uid="uid://daatdecwgwg18" path="res://assets/sprites/cannon.png" id="1_dgm0w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wv5lq"]
+radius = 50.0
+
+[node name="Cannon" type="Node2D" unique_id=1211849008]
+script = ExtResource("1_3pe62")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1998401600]
+texture = ExtResource("1_dgm0w")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=756837276]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=983860501]
+shape = SubResource("CircleShape2D_wv5lq")
+
+[node name="Timer" type="Timer" parent="." unique_id=1219686601]
+
+[node name="DetectionRadius" type="Polygon2D" parent="." unique_id=289704193]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
